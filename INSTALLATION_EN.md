@@ -1,6 +1,9 @@
 # PopKnomi U1 Plus V1.0 (public release) — installation and recovery
 
-**Unofficial experimental firmware for the display only.** Public V1.0 is a rebuild of the confirmed development V1.1, with display version labels changed only. The new binary has not yet been physically tested. A fresh install has not been tested on another unit; this is not a universal installer. Do not apply it to a Panda Knomi or another model. The printer itself is not modified.
+> Source preview: the binary release is not yet available. The installation instructions below refer to the future complete release archive; do not flash files from this source preview.
+
+
+**Unofficial experimental firmware for the display only.** Public V1.0 is a rebuild of the confirmed development V1.1, with display version labels changed only. The project owner confirmed the public V1.0 binary working after OTA on their device on 29 December 2026. A fresh install has not been tested on another unit; this is not a universal installer. Do not apply it to a Panda Knomi or another model. The printer itself is not modified.
 
 ## A. Already running confirmed U1 Plus development firmware (V1.0 or V1.1)
 

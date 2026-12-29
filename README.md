@@ -36,11 +36,11 @@ Personally, the original PopKnomi animations were not quite my style. I preferre
 
 Developed on a BIQU PopKnomi with an ESP32-D0WD-V3 rev. 3.1, 16 MiB flash, 240 × 240 display, connected to a Snapmaker U1 running paxx12 extended firmware. Other hardware revisions and firmware versions are not guaranteed.
 
-**Experimental V1.0 preview:** this public-label build is based on the confirmed development V1.1. The renamed BIN has not yet been physically tested. First installation from stock is not independently hardware validated.
+**Experimental V1.0 preview:** this public-label build is based on the confirmed development V1.1. The renamed public V1.0 BIN was confirmed working after OTA by the project owner on 29 December 2026 on their device. First installation from stock is not independently hardware validated.
 
 The installation guides are available in [English](INSTALLATION_EN.md) and [Italian](INSTALLAZIONE_IT.md). Read them before flashing. A verified full backup of your own original 16 MiB flash is mandatory before initial installation. Keep your backup private. The stock install requires USB and compatibility checks; do not use the OTA feature of the stock BIQU firmware to install this project.
 
-Download files from the [Releases section](https://github.com/g14nluc4/PopKnomi-U1-Plus/releases) once the preview is published.
+The original project source is now available in [source/](source/). The binary release is pending completion of third-party distribution checks. Read [build instructions](source/BUILD.md) and [third-party notices](THIRD_PARTY_NOTICES.txt).
 
 ## Italiano
 

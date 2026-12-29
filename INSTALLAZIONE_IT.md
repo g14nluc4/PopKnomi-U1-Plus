@@ -1,6 +1,9 @@
 # PopKnomi U1 Plus V1.0 (release pubblica) — installazione e ripristino
 
-**Firmware sperimentale indipendente, non ufficiale.** Non è un firmware della stampante. La V1.0 pubblica è ricompilata dalla V1.1 di sviluppo già confermata sul PopKnomi dello sviluppatore; cambia soltanto la numerazione mostrata. Il nuovo BIN non è ancora stato collaudato fisicamente e non garantisce tutte le revisioni. L'installazione da zero richiede USB e scrittura della tabella partizioni: non è stata collaudata su un secondo esemplare. Non usare un pacchetto di aggiornamento BIQU per sostituirlo. Se qualcosa non corrisponde ai controlli qui sotto, fermarsi.
+> Anteprima del sorgente: il rilascio del BIN è in preparazione. Le istruzioni qui sotto fanno riferimento al futuro pacchetto completo; non eseguire il flash a partire da questa anteprima.
+
+
+**Firmware sperimentale indipendente, non ufficiale.** Non è un firmware della stampante. La V1.0 pubblica è ricompilata dalla V1.1 di sviluppo già confermata sul PopKnomi dello sviluppatore; cambia soltanto la numerazione mostrata. Il proprietario del progetto ha confermato il funzionamento del BIN V1.0 dopo aggiornamento OTA sul proprio dispositivo il 29 dicembre 2026; non è garantita la compatibilità con tutte le revisioni. L'installazione da zero richiede USB e scrittura della tabella partizioni: non è stata collaudata su un secondo esemplare. Non usare un pacchetto di aggiornamento BIQU per sostituirlo. Se qualcosa non corrisponde ai controlli qui sotto, fermarsi.
 
 ## A. Se hai già PopKnomi U1 Plus di sviluppo confermata (V1.0 o V1.1)
 
@@ -80,7 +83,7 @@ Verifica il messaggio di hash riuscito e riavvia senza tenere BOOT. Se un ripris
 
 ## D. Sorgente e verifica
 
-`source/` contiene il progetto PlatformIO e le versioni delle librerie usate. Per compilare senza installare:
+`source/` contiene il progetto PlatformIO e le istruzioni per ottenere le librerie usate; vedi BUILD.md. Per compilare senza installare:
 
 ```powershell
 python -m pip install platformio
