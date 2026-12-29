@@ -1,0 +1,16 @@
+Original U1 Plus code and documentation: MIT (see LICENSE). Third-party libraries, fonts and other assets are not relicensed by the project LICENSE. No third-party BIQU firmware/assets distributed. Names BIQU, PopKnomi, Snapmaker U1, paxx12 and Fluidd are used only to identify compatibility; no affiliation is implied.
+
+The following vendored source libraries retain their own copyright and license statements. Their original source and notices are under source/lib/:
+- Adafruit GFX 1.13.0 (BSD; license.txt) https://github.com/adafruit/Adafruit-GFX-Library
+- Adafruit BusIO 1.17.4 (MIT; LICENSE) https://github.com/adafruit/Adafruit_BusIO
+- Adafruit GC9A01A 1.2.0 (BSD attribution and license in source headers) https://github.com/adafruit/Adafruit_GC9A01A
+- ArduinoJson 6.21.5 (MIT; LICENSE.txt) https://github.com/bblanchon/ArduinoJson
+- AnimatedGIF 2.2.3 (Apache 2.0; LICENSE) https://github.com/bitbank2/AnimatedGIF
+
+PlatformIO espressif32 6.10.0, Arduino-ESP32 2.0.17 framework package 3.20017.241212+sha.dcc1105b, ESP-IDF and compiler/toolchain components are fetched by the build. They retain their respective licenses; obtain upstream source and license notices at https://github.com/espressif/arduino-esp32/tree/2.0.17 and https://github.com/espressif/esp-idf. Source project and build instructions are included to rebuild with the linked libraries. Review the upstream redistribution requirements before publication.
+
+Code mapping reference: https://github.com/Snapmaker/u1-klipper/blob/main/klippy/extras/machine_state_manager.py. The project uses numeric state identifiers for interoperability, not the upstream implementation.
+
+Media text rendering uses Manrope (SIL Open Font License 1.1), not distributed as a font file here; exact display artwork is from the U1 Plus renderer.
+
+Arduino-ESP32 framework: LGPL-2.1 and component-specific licenses. See upstream LICENSE files, SDK notices and exact release sources. Local copies of LGPL-2.1, GPL-2.0 and Apache-2.0 texts are in licenses/. Application object and original project source are supplied for rebuilding/relinking. The relink route has not been independently tested; review all linked component notices and any corresponding-source or relinking obligations before public binary redistribution.
